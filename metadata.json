@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Social Boost SMM Panel",
+  "description": "Modern dark-violet SMM Panel for social media marketing services with Apps Script integration and Google Sites embed support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
